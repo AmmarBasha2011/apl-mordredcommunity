@@ -1,20 +1,20 @@
 {
-  "name": "mordredcommunity",
-  "package": "mordredcommunity",
-  "version": "1.0.0",
-  "title": "مكتبة mordredcommunity — مكتبة mordred للغة APL للغة APL",
-  "description": "مكتبة mordred للغة APL. كلمات عربية للغة APL تلف حزمة mordred.",
-  "entry": "mordredcommunity_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mordredcommunity"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mordredcommunity"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mordredcommunity"
+ "name": "mordredcommunity",
+ "package": "mordredcommunity",
+ "version": "1.0.0",
+ "title": "مكتبة mordredcommunity للغة APL",
+ "description": "مكتبة mordred للغة APL. كلمات عربية للغة APL تلف حزمة mordred.",
+ "entry": "mordredcommunity_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mordredcommunity"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mordredcommunity"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mordredcommunity"
 }
